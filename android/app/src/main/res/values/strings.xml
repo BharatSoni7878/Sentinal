@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Exact name Google Assistant uses for “Open &lt;app name&gt;” — say “Open Sentinal”. -->
+    <string name="app_name">Sentinal</string>
+    <string name="shortcut_voice_label">Voice assistant</string>
+    <string name="shortcut_voice_long">Open Sentinal voice commands</string>
+    <string name="shortcut_link_short">Open link</string>
+    <string name="shortcut_link_long">Opens app via sentinal://open</string>
+</resources>

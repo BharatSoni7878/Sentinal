@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Long-press app icon on launcher; some Assistant flows surface shortcut titles. -->
+    <shortcut
+        android:shortcutId="sentinal_voice"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_voice_label"
+        android:shortcutLongLabel="@string/shortcut_voice_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.example.sentinal"
+            android:targetClass="com.example.sentinal.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="sentinal_link"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_link_short"
+        android:shortcutLongLabel="@string/shortcut_link_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="sentinal://open" />
+    </shortcut>
+</shortcuts>
